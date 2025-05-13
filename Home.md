@@ -49,5 +49,56 @@
 ![Image](https://github.com/user-attachments/assets/b8cbd115-e2ee-4e33-886c-63989130e41c)
 ## 17. AI thumbnail:
 ![Image](https://github.com/user-attachments/assets/fa408e71-1d13-4cf5-b2ce-d55c1ce1c42a)
-## 18. 
+## 18. Video page:
+![Image](https://github.com/user-attachments/assets/7c88b4ff-340b-43af-843c-77ec0d444061)
+![Image](https://github.com/user-attachments/assets/ff93d21b-bb99-439c-89b5-d4d33d1fe4ac)
+## 19. Video views:
+![Image](https://github.com/user-attachments/assets/10299283-17b7-463e-96b1-b53b8c2f6dbf)
+## 20. Video reactions:
+![Image](https://github.com/user-attachments/assets/467cf192-dd65-420d-8a4a-d35aae3043a9)
+## 21. Subscriptions:
+![Image](https://github.com/user-attachments/assets/5ac63bb5-ff91-40e0-a34f-a7a5476579a7)
+## 22. Comments:
+![Image](https://github.com/user-attachments/assets/34e4e05c-00c9-4ab1-ab76-35c6fbe6c198)
+![Image](https://github.com/user-attachments/assets/e0c69fa7-699b-4215-a0e9-465ad25a8ab0)
+## 23. Comments infinite loadig:
+![Image](https://github.com/user-attachments/assets/ee38cd11-3971-4b97-9dca-2a535625702f)
+## 24. Comments reaction:
+![Image](https://github.com/user-attachments/assets/c5d20c83-2b54-4215-b3cb-7650d5517634)
+## 25. Comments replies:
+![Image](https://github.com/user-attachments/assets/9232f93d-107a-4139-b118-636f7f2359a4)
+## 26. Suggestions:
+![Image](https://github.com/user-attachments/assets/e1c7e903-7f47-4a0f-bceb-bb104d2eb459)
+![Image](https://github.com/user-attachments/assets/a6650718-cae5-4b60-925b-15fedb520a6a)
+![Image](https://github.com/user-attachments/assets/b01d51ee-7226-46c4-8cea-3deb839abf7b)
+![Image](https://github.com/user-attachments/assets/141d3125-41e9-41da-b31e-94bb8d6de93e)
+## 27. Search page:
+![Image](https://github.com/user-attachments/assets/efe12719-6b1f-4ecc-9666-11aea468a97f)
+![Image](https://github.com/user-attachments/assets/a7af4a06-6a86-4955-b20d-063c5a58ac54)
+## 28. Improvements:
+![Image](https://github.com/user-attachments/assets/bdc698e4-5cbe-4d75-bf2f-11e4928492ff)
+## 29. Home feed:
+![Image](https://github.com/user-attachments/assets/7b580952-f4b0-4dee-bde4-06783057372b)
+## 30. Playlists:
+![Image](https://github.com/user-attachments/assets/235b200b-6973-4fe0-9df8-5176e925bff6)
+## 31. Custom playlists:
+![Image](https://github.com/user-attachments/assets/adbdaf3b-f382-4c37-b05e-1ed4ae6f2f14)
+![Image](https://github.com/user-attachments/assets/d1e0bd2e-433a-4ecb-bd47-bc9bb3ca2398)
+![Image](https://github.com/user-attachments/assets/a9775e60-7cad-40de-b468-a5f059a52995)
+## 32. Populating playlists:
+![Image](https://github.com/user-attachments/assets/c2146739-10c4-4e20-a7dc-6d9a08fdfdcd)
+![Image](https://github.com/user-attachments/assets/d6542bad-bc49-4553-9c72-14f98628e000)
+## 33. Individual playlish:
+![Image](https://github.com/user-attachments/assets/296761fe-a1b8-487a-a07f-e70688ef4536)
+## 34. User page:
+![Image](https://github.com/user-attachments/assets/774fb9c4-11e6-4625-9da3-f6e9d87b22dc)
+## 35. Banner upload:
+![Image](https://github.com/user-attachments/assets/c528c61d-78a0-406e-a3e7-b66d5646ae3c)
+## 36. Subscriptions list:
+![Image](https://github.com/user-attachments/assets/04a167ce-b30e-434f-973e-12f352d9d620)
+## 37. Final improvements:
+![Image](https://github.com/user-attachments/assets/09c497e2-4dc1-4afe-9875-502a3eb21a66)
+## 38. Deployment:
+![Image](https://github.com/user-attachments/assets/c12a4a30-55d4-42e7-96c8-7b22fe78dc3d)
+
 
